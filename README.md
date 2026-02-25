@@ -1,16 +1,126 @@
-# React + Vite
+# 🌦 Weather Dashboard App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Weather Dashboard** built using React that allows users to search for real-time weather information by city name. The application fetches live data from a weather API and displays it in a clean, animated UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+* 🔍 Search weather by city
+* 🌡 Displays temperature, humidity, pressure, and condition
+* ⏳ Loading indicator while fetching data
+* ❌ Error handling for invalid cities
+* 🎨 Modern glassmorphism UI design
+* ⚡ Fast performance using Vite + React
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* JavaScript (ES6+)
+* CSS3 (Custom Styling + Animations)
+* Vite
+* REST API
+
+---
+
+## 📁 Project Structure
+
+```
+src
+ ┣ components
+ ┃ ┣ SearchBar.jsx
+ ┃ ┣ WeatherCard.jsx
+ ┃ ┗ Loader.jsx
+ ┣ services
+ ┃ ┗ weatherService.js
+ ┣ App.jsx
+ ┣ main.jsx
+ ┗ index.css
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+Clone the repository
+
+```
+git clone https://github.com/YOUR_USERNAME/weather-ui.git
+```
+
+Navigate into project
+
+```
+cd weather-ui
+```
+
+Install dependencies
+
+```
+npm install
+```
+
+Run development server
+
+```
+npm run dev
+```
+
+---
+
+## 🔑 API Configuration
+
+Inside
+`src/services/weatherService.js`
+
+Replace with your API key:
+
+```
+const API_KEY = "4dad46b71c2814702976eacf29e46997";
+```
+
+---
+
+## 📸 Preview
+
+Shows weather details including:
+
+* City name
+* Temperature
+* Humidity
+* Pressure
+* Weather condition
+
+---
+
+## 📈 Future Improvements
+
+* 🌍 Location-based weather
+* 📅 Forecast by date
+* 📊 Forecast charts
+* 🌗 Dark/Light theme toggle
+* 📱 Mobile responsive layout
+
+---
+
+output:
+
+<img width="1919" height="1001" alt="image" src="https://github.com/user-attachments/assets/dbb5636d-4fcf-4a6c-9ff1-44925678450b" />
+
+
+
+
+## 👨‍💻 Author
+
+**Manasha**
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
+
+---
+
